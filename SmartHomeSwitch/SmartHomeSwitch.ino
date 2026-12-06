@@ -23,9 +23,7 @@ void setup() {
 }
 
 void toggleDevice(const char * action) {
-  if (!client.connect(HOME_ASSISTANT_URL, HOME_ASSISTANT_PORT)) {
-    return;
-  }
+  if (!client.connect(HOME_ASSISTANT_URL, HOME_ASSISTANT_PORT)) return;
   client.print("POST /api/services/switch/");
   client.print(action);
   client.println(" HTTP/1.1");
