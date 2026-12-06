@@ -3,7 +3,7 @@ name: Format Check
 on: 
   push:
     paths:
-      - SmartThingsSwitch/**
+      - SmartHomeSwitch/**
       - .github/workflows/format-check.yml
 
 jobs:
@@ -18,6 +18,6 @@ jobs:
       - name: Format
         uses: DoozyX/clang-format-lint-action@v0.18
         with:
-          source: "SmartThingsSwitch"
+          source: "SmartHomeSwitch"
           extensions: "cpp,h,ino"
           clangFormatVersion: 14

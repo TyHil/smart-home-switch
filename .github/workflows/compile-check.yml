@@ -3,7 +3,7 @@ name: Compile Check
 on: 
   push:
     paths:
-      - SmartThingsSwitch/**
+      - SmartHomeSwitch/**
       - .github/workflows/compile-check.yml
 
 jobs:
@@ -17,13 +17,13 @@ jobs:
 
       - name: Create dummy secrets.h
         run: |
-          mv SmartThingsSwitch/secrets.example.h SmartThingsSwitch/secrets.h
+          mv SmartHomeSwitch/secrets.example.h SmartHomeSwitch/secrets.h
 
       - name: Compile
         uses: arduino/compile-sketches@v1
         with:
           sketch-paths: |
-            - SmartThingsSwitch
+            - SmartHomeSwitch
           fqbn: "arduino:samd:nano_33_iot"
           libraries: |
             - name: WiFiNINA
